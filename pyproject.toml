@@ -1,0 +1,17 @@
+[project]
+name = "dino"
+version = "0.1.0"
+description = "A simple terminal dinosaur runner game."
+readme = "README.md"
+authors = [
+    { name = "Hamed Bahadorzadeh", email = "h.bahadorzadeh@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+dino = "dino:main"
+
+[build-system]
+requires = ["uv_build>=0.8.23,<0.9.0"]
+build-backend = "uv_build"
